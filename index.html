@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/js_122_Wiktor-Bruy/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paw Haven</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize@2.0.0/modern-normalize.min.css"
+    />
+    <script type="module" crossorigin src="/js_122_Wiktor-Bruy/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/js_122_Wiktor-Bruy/assets/vendor-mJZX4xiB.js">
+    <link rel="stylesheet" crossorigin href="/js_122_Wiktor-Bruy/assets/vendor-8IYOccaR.css">
+    <link rel="stylesheet" crossorigin href="/js_122_Wiktor-Bruy/assets/index-BW03ICzA.css">
+  </head>
+  <body>
+    <header class="header" id="head">
+  <div class="container header-cont">
+    <nav class="header-nav">
+      <div class="header-box-nav">
+        <a href="./index.html" target="_self" title="company logo">
+          <svg class="header-logo" width="159" height="68">
+            <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#logo"></use>
+          </svg>
+        </a>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="#hero" title="Знайди друга"
+              >Знайди друга</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#activ" title="Про нас">Про нас</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#quest" title="Часті запитання"
+              >Часті запитання</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#feedb" title="Історії успіху"
+              >Історії успіху</a
+            >
+          </li>
+        </ul>
+      </div>
+      <a class="frend-li" href="#tails" title="Взяти друга">Взяти друга</a>
+
+      <button
+        class="burger-btn"
+        type="button"
+        role="button"
+        id="data-burger-open"
+        data-menu-open
+      >
+        <svg class="burger-icon" width="24" height="24">
+          <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#menu"></use>
+        </svg>
+      </button>
+    </nav>
+  </div>
+  <a class="header-button-up" href="#head" data-name="head">Піднятись вверх</a>
+  <div class="header-observer"></div>
+</header>
+
+
+    <main>
+      <section class="hero" id="hero">
+  <div class="container hero-cont">
+    <h1 class="hero-title">
+      Кожне життя має значення. Знайди свого вірного друга
+    </h1>
+    <p class="hero-text">
+      Сотні котиків та собачок у притулку Хатинка Лапок чекають на свою родину.
+      Подаруйте їм дім.
+    </p>
+    <a href="#feedb" class="hero-btn-link">Подивитись історії</a>
+  </div>
+</section>
+
+
+      <section class="our-tails" id="tails">
+  <div class="container tails-cont">
+    <h2 class="tails-title">Наші хвостики</h2>
+    <h3 class="tails-sub-title">Вони дуже чекають на знайомство з вами</h3>
+    <ul class="tails-button-list">
+      <li>
+        <button class="tails-select tails-select-active" type="button">
+          Всі
+        </button>
+      </li>
+    </ul>
+    <ul class="tails-gallery"></ul>
+    <div class="tails-loader tails-none"></div>
+    <button class="tails-load-more" type="button">Показати більше</button>
+
+    <div class="tails-pagin-box">
+      <button
+        class="tails-pagin-btn"
+        id="tail-btn-left"
+        type="button"
+        data-pag="left"
+      >
+        <svg width="24" height="24">
+          <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#arrow-left"></use>
+        </svg>
+      </button>
+      <ul class="tails-pag-list">
+        <li><button class="tails-pagin-btn-page" type="button">1</button></li>
+        <li><button class="tails-pagin-btn-none">...</button></li>
+        <li><button class="tails-pagin-btn-page" type="button">4</button></li>
+      </ul>
+      <button
+        class="tails-pagin-btn"
+        id="tail-btn-right"
+        type="button"
+        data-pag="right"
+      >
+        <svg width="24" height="24">
+          <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#arrow-right"></use>
+        </svg>
+      </button>
+    </div>
+
+    <a class="tails-button-up" href="#tails" data-name="tail">До категорій</a>
+    <div class="tails-observer"></div>
+  </div>
+</section>
+
+
+      <section class="activity" id="activ">
+  <div class="container activity-cont">
+    <h2 class="section-title">Чому Хатинка Лапок</h2>
+
+    <div class="slider-wrapper">
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="slide-image">
+              <picture>
+                <source
+                  media="(min-width: 1440px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-desc1-SMsbirGf.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-desc1@2x-LDZDBRgt.jpg 2x"
+                />
+                <source
+                  media="(min-width: 768px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-tab1-min-D5EBq6eu.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-tab1@2x-min-CVA37dCh.jpg 2x"
+                />
+                <source
+                  media="(max-width: 768px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-mob1-min-BfVh5naR.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-mob1@2x-min-DuWLbXud.jpg 2x"
+                />
+                <img
+                  src="/js_122_Wiktor-Bruy/assets/activity-desc1-SMsbirGf.jpg"
+                  alt="Людина з собакою"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="slide-overlay"></div>
+
+              <div class="slide-content">
+                <p class="slide-text">
+                  Все почалося у 2015 році з кількох небайдужих людей та одного
+                  врятованого собаки. Сьогодні ми — один з найбільших притулків
+                  у регіоні, але наша мета незмінна: дати другий шанс тим, кого
+                  зрадили.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="slide-image">
+              <picture>
+                <source
+                  media="(min-width: 1440px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-desc2-CO9FqQG5.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-desc2@2x-C2THTo7Q.jpg 2x"
+                />
+                <source
+                  media="(min-width: 768px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-tab2-min-CjCOq3sS.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-tab2@2x-min-BcTRDtUB.jpg 2x"
+                />
+                <source
+                  media="(max-width: 768px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-mob2-min-7AVqaYkR.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-mob2@2x-min-09gj6GO3.jpg 2x"
+                />
+                <img
+                  src="../img/activity/activity-desc2.jpg"
+                  alt="Собаки в притулку"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="slide-overlay"></div>
+              <div class="slide-content">
+                <p class="slide-text">
+                  Ми рятуємо, реабілітуємо та знаходимо люблячі родини для
+                  безпритульних тварин. Наша мета — не просто дати прихисток, а
+                  й забезпечити кожному "хвостику" щасливе та повноцінне життя в
+                  новій родині.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="slide-image">
+              <picture>
+                <source
+                  media="(min-width: 1440px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-desc3-DRRcPZB1.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-desc3@2x-KJtMRKSh.jpg 2x"
+                />
+                <source
+                  media="(min-width: 768px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-tab3-min-CBtCp1Wi.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-tab3@2x-min-BlMYK3mX.jpg 2x"
+                />
+                <source
+                  media="(max-width: 768px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-mob3-min-DjjJWEPH.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-mob3@2x-min-B2IT-O7t.jpg 2x"
+                />
+                <img
+                  src="/js_122_Wiktor-Bruy/assets/activity-desc3-DRRcPZB1.jpg"
+                  alt="Догляд за тваринами"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="slide-overlay"></div>
+              <div class="slide-content">
+                <p class="slide-text">
+                  "Хатинка Лапок" — це команда професійних ветеринарів,
+                  кінологів та десятків волонтерів, які щодня вкладають свою
+                  душу та час у турботу про наших підопічних. Ми працюємо 24/7,
+                  бо їхнє життя залежить від нас.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="slide-image">
+              <picture>
+                <source
+                  media="(min-width: 1440px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-desc4-CWae-SBp.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-desc4@2x-DIMofK0H.jpg 2x"
+                />
+                <source
+                  media="(min-width: 768px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-tab4-min-B6W98vQk.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-tab4@2x-min-OT1TRE48.jpg 2x"
+                />
+                <source
+                  media="(max-width: 768px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-mob4-min-Bf1xgEKp.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-mob4@2x-min-CYvcDKAf.jpg 2x"
+                />
+                <img
+                  src="/js_122_Wiktor-Bruy/assets/activity-desc4-CWae-SBp.jpg"
+                  alt="Щасливі тварини"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="slide-overlay"></div>
+              <div class="slide-content">
+                <p class="slide-text">
+                  Ми створили безпечний та комфортний простір. Кожна тварина
+                  отримує якісне харчування, своєчасну ветеринарну допомогу,
+                  проходить соціалізацію та гуляє на спеціально обладнаних
+                  майданчиках.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="slide-image">
+              <picture>
+                <source
+                  media="(min-width: 1440px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-desc5-CCxst-hd.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-desc5@2x-BZmDn07A.jpg 2x"
+                />
+                <source
+                  media="(min-width: 768px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-tab5-min-u3Mj_xVI.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-tab5@2x-min-BMZWUCo7.jpg 2x"
+                />
+                <source
+                  media="(max-width: 768px)"
+                  srcset="/js_122_Wiktor-Bruy/assets/activity-mob5-min-DyWAMAQ0.jpg 1x, /js_122_Wiktor-Bruy/assets/activity-mob5@2x-min-DJGUqOqJ.jpg 2x"
+                />
+                <img
+                  src="/js_122_Wiktor-Bruy/assets/activity-desc5-CCxst-hd.jpg"
+                  alt="Волонтери з тваринами"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="slide-overlay"></div>
+              <div class="slide-content">
+                <p class="slide-text">
+                  Ваша допомога — безцінна. Ви можете взяти тваринку додому,
+                  стати волонтером, допомогти фінансово або інформаційно. Кожен
+                  маленький внесок наближає нас до великої мети — світу без
+                  безпритульних тварин.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <div
+        class="swiper-pagination slider-pagination"
+        id="active-swiper-pagination"
+      ></div>
+
+      <div class="slider-navigation">
+        <button
+          class="slider-btn swiper-button-prev-custom"
+          type="button"
+          aria-label="Попередній слайд"
+        >
+          <svg width="20" height="20">
+            <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#arrow-left"></use>
+          </svg>
+        </button>
+
+        <button
+          class="slider-btn swiper-button-next-custom"
+          type="button"
+          aria-label="Наступний слайд"
+        >
+          <svg width="20" height="20">
+            <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#arrow-right"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+      <section class="question" id="quest">
+  <div class="container question-cont">
+    <h2 class="question-name">Все, що ви хотіли знати</h2>
+    <ul class="question-list">
+      <li class="question-item ac">
+        <div class="question-header ac-header">
+          <p class="question-text ac-trigger" id="text">
+            Я мрію про пухнастика! Що мені потрібно зробити, щоб забрати
+            хвостика додому?
+          </p>
+        </div>
+        <div class="question-answer ac-panel">
+          <div class="ac-text">
+            <p class="answer-list-text">
+              Це чудово, що ви готові подарувати дім одному з наших підопічних!
+              Ми дуже раді будемо вам у цьому допомогти. Процес «усиновлення» у
+              нас простий та зрозумілий:
+            </p>
+            <ol class="answer-list">
+              <li>
+                Оберіть друга: Придивіться до наших хвостиків у розділі «Знайди
+                друга».
+              </li>
+              <li>
+                Залиште заявку: Коли відчуєте, що це «ваша» тваринка, натискайте
+                кнопку «Взяти додому» та заповніть коротку анкету.
+              </li>
+              <li>
+                Поговоріть з куратором: Наш волонтер зателефонує вам, щоб
+                познайомитись ближче, розповісти про характер тваринки та
+                відповісти на всі ваші питання.
+              </li>
+              <li>
+                Приїжджайте знайомитись: Якщо ви ідеально підходите одне одному,
+                ми домовимось про зустріч у притулку.
+              </li>
+              <li>
+                Дорога додому: Після знайомства та підписання договору про
+                відповідальне утримання, ваш новий друг поїде з вами у своє
+                нове, щасливе життя!
+              </li>
+            </ol>
+          </div>
+        </div>
+      </li>
+
+      <li class="question-item ac">
+        <div class="question-header ac-header">
+          <p class="question-text ac-trigger">
+            Як мені найкраще підготувати свій дім та родину до появи хвостика?
+          </p>
+        </div>
+        <div class="question-answer ac-panel">
+          <div class="ac-text">
+            <p class="answer-list-text">
+              Чудове питання, яке показує вашу турботу! Переїзд — це завжди
+              невеликий стрес для тваринки, але правильна підготовка зробить цей
+              процес легким і радісним. Ось кілька порад:
+            </p>
+            <ul class="answer-list">
+              <li class="answer-list-item">
+                <span class="question-list-style"></span>
+                <p>
+                  Безпечний простір: Переконайтесь, що на вікнах є сітки, а
+                  дроти та побутова хімія сховані.
+                </p>
+              </li>
+              <li class="answer-list-item">
+                <span class="question-list-style"></span>
+                <p>
+                  Особисті речі: Підготуйте для хвостика дві мисочки (для їжі та
+                  води), лежанку чи будиночок, лоток з наповнювачем для котика
+                  або повідець і нашийник для собачки.
+                </p>
+              </li>
+              <li class="answer-list-item">
+                <span class="question-list-style"></span>
+                <p>
+                  Сімейна розмова: Обговоріть з рідними майбутні обов'язки.
+                  Важливо, щоб усі були готові до появи нового мешканця.
+                </p>
+              </li>
+              <li class="answer-list-item">
+                <span class="question-list-style"></span>
+                <p>
+                  Терпіння та любов: Дайте тваринці час, щоб звикнути. Не квапте
+                  її, будьте поруч, розмовляйте лагідним голосом — і ваша любов
+                  творитиме дива!
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </li>
+
+      <li class="question-item ac">
+        <div class="question-header ac-header">
+          <p class="question-text ac-trigger">
+            Чи можу я бути впевненим, що тваринка здорова? Розкажіть про
+            щеплення.
+          </p>
+        </div>
+        <div class="question-answer ac-panel">
+          <div class="ac-text">
+            <p class="answer-list-text">
+              Так, звісно. Здоров'я наших підопічних — наш головний пріоритет.
+              Кожна тваринка, яка потрапляє до нас, проходить повний огляд у
+              ветеринара. Ми гарантуємо, що:
+            </p>
+            <ul class="answer-list">
+              <li class="answer-list-item">
+                <span class="question-list-style"></span>
+                <p>Усі вакциновані комплексною вакциною за віком.</p>
+              </li>
+              <li class="answer-list-item">
+                <span class="question-list-style"></span>
+                <p>Усі вакциновані комплексною вакциною за віком.</p>
+              </li>
+              <li class="answer-list-item">
+                <span class="question-list-style"></span>
+                <p>
+                  Дорослі тварини (зазвичай від 6-8 місяців)
+                  стерилізовані/кастровані.
+                </p>
+              </li>
+            </ul>
+            <p class="answer-list-text-m">
+              Разом із тваринкою ви обов'язково отримаєте її ветеринарний
+              паспорт з усіма відмітками. Якщо у когось є особливі потреби у
+              догляді чи харчуванні, ми чесно і детально про це розповімо.
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="question-item ac">
+        <div class="question-header ac-header">
+          <p class="question-text ac-trigger">
+            Я дуже хочу допомогти, але поки не готовий до адопції. Чим я можу
+            підтримати «Хатинку лапок»?
+          </p>
+        </div>
+        <div class="question-answer ac-panel">
+          <div class="ac-text">
+            <p class="answer-list-text">
+              Дякуємо вам за велике серце та бажання допомогти! Кожна допомога
+              для нас безцінна. Навіть якщо ви не можете взяти тваринку, ви
+              можете стати її янголом-охоронцем. Ось як:
+            </p>
+            <ul class="answer-list">
+              <li class="answer-list-item">
+                <span class="question-list-style"></span>
+                <p>
+                  Допомогти фінансово: Ваша пожертва піде на корм, ліки, оплату
+                  комунальних послуг та зарплату персоналу.
+                </p>
+              </li>
+              <li class="answer-list-item">
+                <span class="question-list-style"></span>
+                <p>
+                  Стати волонтером: Нам завжди потрібні люблячі руки для
+                  прогулянок з собачками, прибирання та, найголовніше, для
+                  спілкування з тваринками.
+                </p>
+              </li>
+              <li class="answer-list-item">
+                <span class="question-list-style"></span>
+                <p>
+                  Подарувати необхідне: Ми завжди раді кормам, лікам,
+                  наповнювачам для лотків, іграшкам, теплим ковдрам.
+                </p>
+              </li>
+              <li class="answer-list-item">
+                <span class="question-list-style"></span>
+                <p>
+                  Допомогти інформаційно: Найпростіший, але дуже дієвий спосіб —
+                  розповідати про нас у соцмережах. Можливо, саме ваш репост
+                  допоможе комусь знайти свою долю!
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </li>
+
+      <li class="question-item ac">
+        <div class="question-header ac-header">
+          <p class="question-text ac-trigger">
+            Мені сподобалась одна з ваших тваринок на сайті. Чи можу я приїхати,
+            щоб познайомитися з нею особисто?
+          </p>
+        </div>
+        <div class="question-answer ac-panel">
+          <p class="answer-list-text ac-text answer-finish-text">
+            <span>
+              Авжеж! Ми віримо, що справжня магія стається лише при особистій
+              зустрічі. Щоб знайомство було комфортним і для вас, і для
+              тваринки, ми просимо вас спочатку заповнити онлайн-заявку на
+              нашому сайті.
+            </span>
+            <span>
+              Після цього з вами зв'яжеться куратор тваринки, щоб домовитись про
+              зручний час для вашого візиту. Такий підхід дозволяє нам приділити
+              вам максимум уваги та уникнути зайвого стресу для наших
+              підопічних. З нетерпінням чекаємо на знайомство!
+            </span>
+          </p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+      <section class="feedback" id="feedb">
+  <div class="container feedback-cont">
+    <h2 class="feedback-title">Щасливі історії, що надихають</h2>
+    <p class="feedback-text">
+      Ці хвостики вже знайшли свій дім. Ваш майбутній друг теж чекає на вас
+    </p>
+    <div class="swiper feedback-swiper">
+      <span class="loader feedback-loader hidden"></span>
+      <div class="swiper-wrapper feedback-swiper-wrapper"></div>
+    </div>
+    <div class="feedback-controls">
+      <div class="swiper-pagination" id="swiper-pagination"></div>
+      <div class="feedback-navigation">
+        <div class="swiper-button-prev">
+          <svg class="feedback-swiper-icon" width="24" height="24">
+            <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#arrow-left"></use>
+          </svg>
+        </div>
+        <div class="swiper-button-next">
+          <svg class="feedback-swiper-icon" width="24" height="24">
+            <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#arrow-right"></use>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <footer class="footer" id="footer">
+  <div class="footer-bg">
+    <div class="container footer-cont">
+      <div class="footer-inner">
+        <!-- лого -->
+        <a href="index.html" class="footer-logo">
+          <svg class="footer-logo-icon" viewBox="0 0 302 129.43">
+            <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#logo"></use>
+          </svg>
+        </a>
+        <!-- навігація -->
+        <nav class="footer-nav" aria-label="Навігація футера">
+          <ul class="footer-nav-list">
+            <li class="footer-nav-item">
+              <a href="#hero" class="footer-nav-link">Про нас</a>
+            </li>
+            <li class="footer-nav-item">
+              <a href="#tails" class="footer-nav-link">Знайти друга</a>
+            </li>
+            <li class="footer-nav-item">
+              <a href="#quest" class="footer-nav-link">Часті питання</a>
+            </li>
+            <li class="footer-nav-item">
+              <a href="#feedb" class="footer-nav-link">Історії успіху</a>
+            </li>
+          </ul>
+        </nav>
+        <!-- соц.лінки -->
+        <ul class="footer-socials">
+          <li>
+            <a
+              href="https://www.facebook.com/"
+              class="footer-social-link"
+              target="_blank"
+            >
+              <svg width="32" height="32" aria-hidden="true">
+                <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.instagram.com/"
+              class="footer-social-link"
+              target="_blank"
+            >
+              <svg width="32" height="32" aria-hidden="true">
+                <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#instagram"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <!-- розділювач -->
+    <div class="footer-divider"></div>
+    <!-- авт.права -->
+    <div class="container footer-copy-cont">
+      <p class="footer-copy">© 2025 Хатинка лапок. Всі права захищені.</p>
+    </div>
+  </div>
+</footer>
+
+
+    <div class="mobile-menu" id="mobile-menu" data-menu>
+  <div class="container mobile-menu-container">
+    <div class="mobile-menu-top">
+      <a href="index.html">
+        <svg class="header-logo" width="159.5" height="68.36">
+          <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#logo"></use>
+        </svg>
+      </a>
+      <button class="mobile-menu-close" id="data-burger-close" data-menu-close>
+        <svg class="svg-icon-close" width="24" height="24">
+          <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#close"></use>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu-bloc">
+      <nav class="mobile-menu-nav">
+        <ul class="mobile-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="#hero" title="Знайди друга"
+              >Знайди друга</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#activ" title="Про нас">Про нас</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#quest" title="Часті запитання"
+              >Часті запитання</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#feedb" title="Історії успіху"
+              >Історії успіху</a
+            >
+          </li>
+        </ul>
+        <a class="nav-link-exp" href="#tails" title="Взяти друга"
+          >Взяти друга</a
+        >
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="modal-card-overlay">
+  <div class="modal-card">
+    <button class="modal-card-close-btn">
+      <svg width="24" height="24" class="modal-card-close-btn-svg">
+        <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#close"></use>
+      </svg>
+    </button>
+    <div class="modal-card-box"></div>
+  </div>
+</div>
+
+
+    <div class="modal-input-overlay is-hidden" id="modalinputOverlay">
+  <div class="modal-input">
+    <button
+      class="modal-input-close"
+      type="button"
+      id="modalinputClose"
+      aria-label="Close modal"
+    >
+      <svg class="modal-input-close-icon" width="24" height="24">
+        <use href="/js_122_Wiktor-Bruy/assets/icons-BYc9LF7E.svg#close"></use>
+      </svg>
+    </button>
+
+    <h2 class="modal-input-title">Залишіть заявку на знайомство</h2>
+
+    <form class="modal-input-form" id="modalinputForm" novalidate>
+      <label class="modal-input-form-label">
+        Імʼя*
+        <input
+          class="modal-input-text"
+          name="name"
+          type="text"
+          placeholder="Андрій"
+          minlength="2"
+          required
+        />
+        <span class="modal-input-error"></span>
+      </label>
+
+      <label class="modal-input-form-label">
+        Телефон*
+        <input
+          class="modal-input-tel"
+          name="phone"
+          type="tel"
+          placeholder="+380955559922"
+          required
+        />
+        <span class="modal-input-error"></span>
+      </label>
+
+      <label class="modal-input-form-label">
+        Коментар
+        <textarea
+          name="comment"
+          placeholder="Напишіть ваш коментар"
+          minlength="5"
+        >
+        </textarea>
+        <span class="modal-input-error"></span>
+      </label>
+
+      <button type="submit" class="modal-input-form-submitbtn">
+        Надіслати
+      </button>
+    </form>
+  </div>
+</div>
+
+
+  </body>
+</html>
