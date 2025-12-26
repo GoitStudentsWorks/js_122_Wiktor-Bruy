@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/paw-haven/",
+    "build": "vite build --base=/js_122_Wiktor-Bruy/",
     "preview": "vite preview"
   },
   "devDependencies": {
